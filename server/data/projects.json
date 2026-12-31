@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Planning project....",
+    "description": "Cofee site",
+    "files": {},
+    "messages": [
+      {
+        "role": "user",
+        "content": "Cofee site"
+      },
+      {
+        "role": "assistant",
+        "content": "Planning project structure..."
+      },
+      {
+        "role": "assistant",
+        "content": "Generation failed: No API key in the Authorization header: expected \"Bearer sk-or-...\". Check that your OpenRouter API key environment variable is set",
+        "timestamp": "2026-12-24T17:54:23.113Z"
+      },
+      {
+        "role": "user",
+        "content": "hloo",
+        "timestamp": "2026-12-24T17:55:27.009Z"
+      }
+    ],
+    "version": 0,
+    "status": "revising",
+    "filesPlanned": [],
+    "currentFile": null,
+    "error": "No API key in the Authorization header: expected \"Bearer sk-or-...\". Check that your OpenRouter API key environment variable is set",
+    "_id": "1df8a3e0-be20-4185-95c7-4cf53a9c54f8",
+    "filesGenerated": [],
+    "createdAt": "2026-12-24T17:54:22.904Z",
+    "updatedAt": "2026-12-24T17:55:27.010Z",
+    "published": false
+  },
+  {
+    "name": "Planning project....",
+    "description": "Build an e-commerce website",
+    "files": {},
+    "messages": [
+      {
+        "role": "user",
+        "content": "Build an e-commerce website"
+      },
+      {
+        "role": "assistant",
+        "content": "Planning project structure..."
+      },
+      {
+        "role": "assistant",
+        "content": "Generation failed: No API key in the Authorization header: expected \"Bearer sk-or-...\". Check that your OpenRouter API key environment variable is set",
+        "timestamp": "2026-12-24T17:55:48.792Z"
+      }
+    ],
+    "version": 0,
+    "status": "failed",
+    "filesPlanned": [],
+    "currentFile": null,
+    "error": "No API key in the Authorization header: expected \"Bearer sk-or-...\". Check that your OpenRouter API key environment variable is set",
+    "_id": "2dc98e21-3df5-4fbc-a9a6-fff9c7794eb0",
+    "filesGenerated": [],
+    "createdAt": "2026-12-24T17:55:48.636Z",
+    "updatedAt": "2026-12-24T17:55:48.793Z",
+    "published": false
+  }
+]
